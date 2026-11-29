@@ -4,9 +4,9 @@
 
 ### **Back-End Developer | Systems Analysis & Development Student**
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/SEU-USUARIO-AQUI)
-[![Portfolio](https://img.shields.io/badge/Portfolio-DF2531?style=for-the-badge&logo=googlechrome&logoColor=white)](https://SEU-PORTFOLIO-AQUI.com)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:seu-email@exemplo.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/joão-vitor-saravalli-33356734a)
+[![Portfolio](https://img.shields.io/badge/Portfolio-DF2531?style=for-the-badge&logo=googlechrome&logoColor=white)](https://jvsaravalli.github.io/)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:jv.saravalli@gmail.co,)
 
 </div>
 
