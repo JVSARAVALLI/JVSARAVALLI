@@ -1,16 +1,62 @@
 <div align="center">
-
-# Hi there, I'm João Vitor do Nascimento Saravalli! 👋
-
-### **Back-End Developer | Systems Analysis & Development Student**
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/joão-vitor-saravalli-33356734a)
-[![Portfolio](https://img.shields.io/badge/Portfolio-DF2531?style=for-the-badge&logo=googlechrome&logoColor=white)](https://jvsaravalli.github.io/)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:jv.saravalli@gmail.co,)
-
+  <h1>Olá, eu sou o João Vitor 👋 | Hi, I'm João Vitor 👋</h1>
+  <p><b>Desenvolvedor Back-End & Arquitetura de Banco de Dados | Back-End Developer & Database Architecture</b></p>
+  <p>
+    <a href="#-português">🇧🇷 Português</a> •
+    <a href="#-english">🇺🇸 English</a>
+  </p>
 </div>
 
 ---
+
+## 🇧🇷 Português
+
+### 👨‍💻 Sobre Mim
+
+Sou estudante de **Análise e Desenvolvimento de Sistemas (ADS)** com foco em **desenvolvimento Back-End**, arquitetura de banco de dados e construção de aplicações web confiáveis e bem estruturadas. Gosto de transformar regras de negócio complexas em código limpo e de fácil manutenção — desde a modelagem de bancos relacionais e criação de APIs RESTful até a integração com interfaces front-end dinâmicas.
+
+- 🔭 **Atualmente desenvolvendo:** Aplicações web full-stack com **PHP**, **MySQL** e **JavaScript**, com foco em APIs REST, dashboards CRUD e modelagem cronológica de dados.
+- 🌱 **Aprofundando conhecimentos em:** Programação Orientada a Objetos (POO), arquitetura de software, otimização de consultas e ecossistemas back-end com **Java**, **C#** e **Python**.
+- 💡 **Principais interesses:** Engenharia back-end, bancos de dados relacionais, integridade de dados e resolução de problemas através da lógica de programação.
+- 🤝 **Aberto a:** Estágios, oportunidades como desenvolvedor júnior (Back-End / Full-Stack) e projetos colaborativos open-source.
+
+---
+
+### 🛠️ Tecnologias & Ferramentas
+
+#### **Back-End & Linguagens de Programação**
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white)
+![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
+
+#### **Banco de Dados & Modelagem**
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-025E8C?style=for-the-badge&logo=postgresql&logoColor=white)
+
+#### **Front-End & Web**
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+
+#### **Ferramentas & Ambiente**
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+
+---
+
+### 🚀 Projeto em Destaque
+
+| Projeto | Descrição | Stack |
+| :--- | :--- | :--- |
+| **[Monitor C.R.I.S. — Ordem Paranormal](https://github.com/JVSARAVALLI/Monitor-C-R-I-S-ORDEM-PARANORMAL)** | Dashboard analítico full-stack e terminal administrativo CRUD para rastreamento de tempo de tela de personagens, codinomes por temporada e propagação cronológica de status ao longo dos episódios. | `PHP` `MySQL` `REST API` `JavaScript` `HTML/CSS` |
+
+---
+---
+
+## 🇺🇸 English
 
 ### 👨‍💻 About Me
 
@@ -52,7 +98,7 @@ I am a **Systems Analysis and Development (ADS)** student focused on **Back-end 
 
 | Project | Description | Stack |
 | :--- | :--- | :--- |
-| **C.R.I.S. — Exposure Monitor** | Full-stack analytical dashboard and administrative CRUD terminal to track character screen time, seasonal aliases, and chronological status propagation across episodes. | `PHP` `MySQL` `REST API` `JavaScript` `HTML/CSS` |
+| **[C.R.I.S. — Exposure Monitor](https://github.com/JVSARAVALLI/Monitor-C-R-I-S-ORDEM-PARANORMAL)** | Full-stack analytical dashboard and administrative CRUD terminal to track character screen time, seasonal aliases, and chronological status propagation across episodes. | `PHP` `MySQL` `REST API` `JavaScript` `HTML/CSS` |
 
 ---
 
@@ -76,5 +122,5 @@ I am a **Systems Analysis and Development (ADS)** student focused on **Back-end 
 ---
 
 <div align="center">
-  <sub><i>"Clean logic, solid databases, and continuous learning."</i></sub>
+  <sub><i>"Lógica limpa, bancos de dados sólidos e aprendizado contínuo." • "Clean logic, solid databases, and continuous learning."</i></sub>
 </div>
