@@ -117,18 +117,7 @@ I am a **Systems Analysis and Development (ADS)** student focused on **Back-end 
 ### 📊 GitHub Analytics & Contributions
 
 <div align="center">
-  <img height="175em" src="https://github-readme-stats.vercel.app/api?username=JVSARAVALLI&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true" />
-  <img height="175em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=JVSARAVALLI&layout=compact&langs_count=8&theme=tokyonight&hide_border=true" />
-</div>
-
-<div align="center">
   <img src="https://streak-stats.demolab.com?user=JVSARAVALLI&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
-</div>
-
-<br />
-
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=JVSARAVALLI&theme=tokyo-night&hide_border=true&area=true" alt="Contribution Graph" />
 </div>
 
 ---
